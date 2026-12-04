@@ -167,9 +167,6 @@ export OPENAI_API_KEY=...         # or another LLM provider supported by LangCha
 ## Usage
 
 ```bash
-# Rebuild the planner tables from the CoalMine data
-python src/data/generate_dataset.py
-
 # Rebuild EDA tables and charts
 python src/visualization/run_eda.py
 
