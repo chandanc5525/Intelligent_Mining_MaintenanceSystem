@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+langchain
+langgraph
+langsmith
+langchain-openai
+pydantic
+fastapi
+uvicorn
+pytest

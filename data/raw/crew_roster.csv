@@ -1,0 +1,253 @@
+crew_id,mine_id,date,shift,skills,available,crew_size
+01-CREW-01,MINE_01,2026-01-26,A (06-14),Electrical|Mechanical,1,4
+01-CREW-01,MINE_01,2026-01-27,A (06-14),Electrical|Mechanical,1,4
+01-CREW-01,MINE_01,2026-01-28,A (06-14),Electrical|Mechanical,1,4
+01-CREW-01,MINE_01,2026-01-29,A (06-14),Electrical|Mechanical,1,3
+01-CREW-01,MINE_01,2026-01-30,A (06-14),Electrical|Mechanical,1,5
+01-CREW-01,MINE_01,2026-01-31,A (06-14),Electrical|Mechanical,1,5
+01-CREW-01,MINE_01,2026-02-01,A (06-14),Electrical|Mechanical,1,4
+01-CREW-01,MINE_01,2026-02-02,A (06-14),Electrical|Mechanical,1,4
+01-CREW-01,MINE_01,2026-02-03,A (06-14),Electrical|Mechanical,1,5
+01-CREW-01,MINE_01,2026-02-04,A (06-14),Electrical|Mechanical,1,4
+01-CREW-01,MINE_01,2026-02-05,A (06-14),Electrical|Mechanical,1,4
+01-CREW-01,MINE_01,2026-02-06,A (06-14),Electrical|Mechanical,1,4
+01-CREW-01,MINE_01,2026-02-07,A (06-14),Electrical|Mechanical,1,3
+01-CREW-01,MINE_01,2026-02-08,A (06-14),Electrical|Mechanical,1,3
+01-CREW-02,MINE_01,2026-01-26,B (14-22),Electrical|Mechanical,1,5
+01-CREW-02,MINE_01,2026-01-27,B (14-22),Electrical|Mechanical,1,3
+01-CREW-02,MINE_01,2026-01-28,B (14-22),Electrical|Mechanical,1,4
+01-CREW-02,MINE_01,2026-01-29,B (14-22),Electrical|Mechanical,1,3
+01-CREW-02,MINE_01,2026-01-30,B (14-22),Electrical|Mechanical,1,5
+01-CREW-02,MINE_01,2026-01-31,B (14-22),Electrical|Mechanical,1,5
+01-CREW-02,MINE_01,2026-02-01,B (14-22),Electrical|Mechanical,1,4
+01-CREW-02,MINE_01,2026-02-02,B (14-22),Electrical|Mechanical,1,3
+01-CREW-02,MINE_01,2026-02-03,B (14-22),Electrical|Mechanical,1,5
+01-CREW-02,MINE_01,2026-02-04,B (14-22),Electrical|Mechanical,1,4
+01-CREW-02,MINE_01,2026-02-05,B (14-22),Electrical|Mechanical,1,5
+01-CREW-02,MINE_01,2026-02-06,B (14-22),Electrical|Mechanical,1,5
+01-CREW-02,MINE_01,2026-02-07,B (14-22),Electrical|Mechanical,1,5
+01-CREW-02,MINE_01,2026-02-08,B (14-22),Electrical|Mechanical,1,5
+01-CREW-03,MINE_01,2026-01-26,C (22-06),Electrical|Mechanical,1,4
+01-CREW-03,MINE_01,2026-01-27,C (22-06),Electrical|Mechanical,1,4
+01-CREW-03,MINE_01,2026-01-28,C (22-06),Electrical|Mechanical,1,3
+01-CREW-03,MINE_01,2026-01-29,C (22-06),Electrical|Mechanical,1,4
+01-CREW-03,MINE_01,2026-01-30,C (22-06),Electrical|Mechanical,1,3
+01-CREW-03,MINE_01,2026-01-31,C (22-06),Electrical|Mechanical,1,5
+01-CREW-03,MINE_01,2026-02-01,C (22-06),Electrical|Mechanical,1,5
+01-CREW-03,MINE_01,2026-02-02,C (22-06),Electrical|Mechanical,1,5
+01-CREW-03,MINE_01,2026-02-03,C (22-06),Electrical|Mechanical,1,5
+01-CREW-03,MINE_01,2026-02-04,C (22-06),Electrical|Mechanical,1,4
+01-CREW-03,MINE_01,2026-02-05,C (22-06),Electrical|Mechanical,1,5
+01-CREW-03,MINE_01,2026-02-06,C (22-06),Electrical|Mechanical,1,4
+01-CREW-03,MINE_01,2026-02-07,C (22-06),Electrical|Mechanical,1,3
+01-CREW-03,MINE_01,2026-02-08,C (22-06),Electrical|Mechanical,1,5
+01-CREW-04,MINE_01,2026-01-26,A (06-14),Mechanical,1,4
+01-CREW-04,MINE_01,2026-01-27,A (06-14),Mechanical,0,5
+01-CREW-04,MINE_01,2026-01-28,A (06-14),Mechanical,1,4
+01-CREW-04,MINE_01,2026-01-29,A (06-14),Mechanical,1,5
+01-CREW-04,MINE_01,2026-01-30,A (06-14),Mechanical,1,4
+01-CREW-04,MINE_01,2026-01-31,A (06-14),Mechanical,1,3
+01-CREW-04,MINE_01,2026-02-01,A (06-14),Mechanical,1,3
+01-CREW-04,MINE_01,2026-02-02,A (06-14),Mechanical,1,5
+01-CREW-04,MINE_01,2026-02-03,A (06-14),Mechanical,1,4
+01-CREW-04,MINE_01,2026-02-04,A (06-14),Mechanical,1,4
+01-CREW-04,MINE_01,2026-02-05,A (06-14),Mechanical,1,3
+01-CREW-04,MINE_01,2026-02-06,A (06-14),Mechanical,0,5
+01-CREW-04,MINE_01,2026-02-07,A (06-14),Mechanical,1,5
+01-CREW-04,MINE_01,2026-02-08,A (06-14),Mechanical,1,3
+01-CREW-05,MINE_01,2026-01-26,B (14-22),Belt splicing|Electrical,0,4
+01-CREW-05,MINE_01,2026-01-27,B (14-22),Belt splicing|Electrical,0,4
+01-CREW-05,MINE_01,2026-01-28,B (14-22),Belt splicing|Electrical,1,5
+01-CREW-05,MINE_01,2026-01-29,B (14-22),Belt splicing|Electrical,1,3
+01-CREW-05,MINE_01,2026-01-30,B (14-22),Belt splicing|Electrical,1,5
+01-CREW-05,MINE_01,2026-01-31,B (14-22),Belt splicing|Electrical,1,3
+01-CREW-05,MINE_01,2026-02-01,B (14-22),Belt splicing|Electrical,1,4
+01-CREW-05,MINE_01,2026-02-02,B (14-22),Belt splicing|Electrical,0,4
+01-CREW-05,MINE_01,2026-02-03,B (14-22),Belt splicing|Electrical,1,4
+01-CREW-05,MINE_01,2026-02-04,B (14-22),Belt splicing|Electrical,1,5
+01-CREW-05,MINE_01,2026-02-05,B (14-22),Belt splicing|Electrical,1,5
+01-CREW-05,MINE_01,2026-02-06,B (14-22),Belt splicing|Electrical,0,5
+01-CREW-05,MINE_01,2026-02-07,B (14-22),Belt splicing|Electrical,1,3
+01-CREW-05,MINE_01,2026-02-08,B (14-22),Belt splicing|Electrical,1,3
+01-CREW-06,MINE_01,2026-01-26,C (22-06),Belt splicing|Electrical,1,4
+01-CREW-06,MINE_01,2026-01-27,C (22-06),Belt splicing|Electrical,1,3
+01-CREW-06,MINE_01,2026-01-28,C (22-06),Belt splicing|Electrical,0,3
+01-CREW-06,MINE_01,2026-01-29,C (22-06),Belt splicing|Electrical,0,5
+01-CREW-06,MINE_01,2026-01-30,C (22-06),Belt splicing|Electrical,1,5
+01-CREW-06,MINE_01,2026-01-31,C (22-06),Belt splicing|Electrical,1,5
+01-CREW-06,MINE_01,2026-02-01,C (22-06),Belt splicing|Electrical,1,4
+01-CREW-06,MINE_01,2026-02-02,C (22-06),Belt splicing|Electrical,1,4
+01-CREW-06,MINE_01,2026-02-03,C (22-06),Belt splicing|Electrical,1,4
+01-CREW-06,MINE_01,2026-02-04,C (22-06),Belt splicing|Electrical,1,5
+01-CREW-06,MINE_01,2026-02-05,C (22-06),Belt splicing|Electrical,1,4
+01-CREW-06,MINE_01,2026-02-06,C (22-06),Belt splicing|Electrical,0,4
+01-CREW-06,MINE_01,2026-02-07,C (22-06),Belt splicing|Electrical,1,3
+01-CREW-06,MINE_01,2026-02-08,C (22-06),Belt splicing|Electrical,1,4
+02-CREW-01,MINE_02,2026-01-26,A (06-14),Belt splicing|Mechanical,1,5
+02-CREW-01,MINE_02,2026-01-27,A (06-14),Belt splicing|Mechanical,1,3
+02-CREW-01,MINE_02,2026-01-28,A (06-14),Belt splicing|Mechanical,1,5
+02-CREW-01,MINE_02,2026-01-29,A (06-14),Belt splicing|Mechanical,1,3
+02-CREW-01,MINE_02,2026-01-30,A (06-14),Belt splicing|Mechanical,1,5
+02-CREW-01,MINE_02,2026-01-31,A (06-14),Belt splicing|Mechanical,1,5
+02-CREW-01,MINE_02,2026-02-01,A (06-14),Belt splicing|Mechanical,1,4
+02-CREW-01,MINE_02,2026-02-02,A (06-14),Belt splicing|Mechanical,1,5
+02-CREW-01,MINE_02,2026-02-03,A (06-14),Belt splicing|Mechanical,1,3
+02-CREW-01,MINE_02,2026-02-04,A (06-14),Belt splicing|Mechanical,1,3
+02-CREW-01,MINE_02,2026-02-05,A (06-14),Belt splicing|Mechanical,1,3
+02-CREW-01,MINE_02,2026-02-06,A (06-14),Belt splicing|Mechanical,1,4
+02-CREW-01,MINE_02,2026-02-07,A (06-14),Belt splicing|Mechanical,1,5
+02-CREW-01,MINE_02,2026-02-08,A (06-14),Belt splicing|Mechanical,1,3
+02-CREW-02,MINE_02,2026-01-26,B (14-22),Belt splicing|Mechanical,1,3
+02-CREW-02,MINE_02,2026-01-27,B (14-22),Belt splicing|Mechanical,1,5
+02-CREW-02,MINE_02,2026-01-28,B (14-22),Belt splicing|Mechanical,1,3
+02-CREW-02,MINE_02,2026-01-29,B (14-22),Belt splicing|Mechanical,1,5
+02-CREW-02,MINE_02,2026-01-30,B (14-22),Belt splicing|Mechanical,1,4
+02-CREW-02,MINE_02,2026-01-31,B (14-22),Belt splicing|Mechanical,1,4
+02-CREW-02,MINE_02,2026-02-01,B (14-22),Belt splicing|Mechanical,1,3
+02-CREW-02,MINE_02,2026-02-02,B (14-22),Belt splicing|Mechanical,1,4
+02-CREW-02,MINE_02,2026-02-03,B (14-22),Belt splicing|Mechanical,1,5
+02-CREW-02,MINE_02,2026-02-04,B (14-22),Belt splicing|Mechanical,1,3
+02-CREW-02,MINE_02,2026-02-05,B (14-22),Belt splicing|Mechanical,1,5
+02-CREW-02,MINE_02,2026-02-06,B (14-22),Belt splicing|Mechanical,1,4
+02-CREW-02,MINE_02,2026-02-07,B (14-22),Belt splicing|Mechanical,1,5
+02-CREW-02,MINE_02,2026-02-08,B (14-22),Belt splicing|Mechanical,1,4
+02-CREW-03,MINE_02,2026-01-26,C (22-06),Mechanical,1,4
+02-CREW-03,MINE_02,2026-01-27,C (22-06),Mechanical,1,3
+02-CREW-03,MINE_02,2026-01-28,C (22-06),Mechanical,1,4
+02-CREW-03,MINE_02,2026-01-29,C (22-06),Mechanical,1,3
+02-CREW-03,MINE_02,2026-01-30,C (22-06),Mechanical,1,4
+02-CREW-03,MINE_02,2026-01-31,C (22-06),Mechanical,1,4
+02-CREW-03,MINE_02,2026-02-01,C (22-06),Mechanical,1,3
+02-CREW-03,MINE_02,2026-02-02,C (22-06),Mechanical,1,5
+02-CREW-03,MINE_02,2026-02-03,C (22-06),Mechanical,1,4
+02-CREW-03,MINE_02,2026-02-04,C (22-06),Mechanical,1,5
+02-CREW-03,MINE_02,2026-02-05,C (22-06),Mechanical,1,3
+02-CREW-03,MINE_02,2026-02-06,C (22-06),Mechanical,1,3
+02-CREW-03,MINE_02,2026-02-07,C (22-06),Mechanical,1,4
+02-CREW-03,MINE_02,2026-02-08,C (22-06),Mechanical,1,3
+02-CREW-04,MINE_02,2026-01-26,A (06-14),Electrical,0,3
+02-CREW-04,MINE_02,2026-01-27,A (06-14),Electrical,1,5
+02-CREW-04,MINE_02,2026-01-28,A (06-14),Electrical,1,3
+02-CREW-04,MINE_02,2026-01-29,A (06-14),Electrical,1,4
+02-CREW-04,MINE_02,2026-01-30,A (06-14),Electrical,1,4
+02-CREW-04,MINE_02,2026-01-31,A (06-14),Electrical,0,3
+02-CREW-04,MINE_02,2026-02-01,A (06-14),Electrical,1,5
+02-CREW-04,MINE_02,2026-02-02,A (06-14),Electrical,1,3
+02-CREW-04,MINE_02,2026-02-03,A (06-14),Electrical,1,3
+02-CREW-04,MINE_02,2026-02-04,A (06-14),Electrical,1,4
+02-CREW-04,MINE_02,2026-02-05,A (06-14),Electrical,1,5
+02-CREW-04,MINE_02,2026-02-06,A (06-14),Electrical,1,5
+02-CREW-04,MINE_02,2026-02-07,A (06-14),Electrical,1,3
+02-CREW-04,MINE_02,2026-02-08,A (06-14),Electrical,1,5
+02-CREW-05,MINE_02,2026-01-26,B (14-22),Mechanical,1,3
+02-CREW-05,MINE_02,2026-01-27,B (14-22),Mechanical,1,4
+02-CREW-05,MINE_02,2026-01-28,B (14-22),Mechanical,1,3
+02-CREW-05,MINE_02,2026-01-29,B (14-22),Mechanical,0,4
+02-CREW-05,MINE_02,2026-01-30,B (14-22),Mechanical,1,5
+02-CREW-05,MINE_02,2026-01-31,B (14-22),Mechanical,1,5
+02-CREW-05,MINE_02,2026-02-01,B (14-22),Mechanical,1,5
+02-CREW-05,MINE_02,2026-02-02,B (14-22),Mechanical,0,4
+02-CREW-05,MINE_02,2026-02-03,B (14-22),Mechanical,1,5
+02-CREW-05,MINE_02,2026-02-04,B (14-22),Mechanical,0,3
+02-CREW-05,MINE_02,2026-02-05,B (14-22),Mechanical,1,4
+02-CREW-05,MINE_02,2026-02-06,B (14-22),Mechanical,1,4
+02-CREW-05,MINE_02,2026-02-07,B (14-22),Mechanical,1,5
+02-CREW-05,MINE_02,2026-02-08,B (14-22),Mechanical,1,4
+02-CREW-06,MINE_02,2026-01-26,C (22-06),Electrical,1,4
+02-CREW-06,MINE_02,2026-01-27,C (22-06),Electrical,1,3
+02-CREW-06,MINE_02,2026-01-28,C (22-06),Electrical,0,3
+02-CREW-06,MINE_02,2026-01-29,C (22-06),Electrical,1,5
+02-CREW-06,MINE_02,2026-01-30,C (22-06),Electrical,1,5
+02-CREW-06,MINE_02,2026-01-31,C (22-06),Electrical,1,5
+02-CREW-06,MINE_02,2026-02-01,C (22-06),Electrical,1,5
+02-CREW-06,MINE_02,2026-02-02,C (22-06),Electrical,1,4
+02-CREW-06,MINE_02,2026-02-03,C (22-06),Electrical,1,3
+02-CREW-06,MINE_02,2026-02-04,C (22-06),Electrical,1,4
+02-CREW-06,MINE_02,2026-02-05,C (22-06),Electrical,0,4
+02-CREW-06,MINE_02,2026-02-06,C (22-06),Electrical,1,4
+02-CREW-06,MINE_02,2026-02-07,C (22-06),Electrical,1,3
+02-CREW-06,MINE_02,2026-02-08,C (22-06),Electrical,1,3
+03-CREW-01,MINE_03,2026-01-26,A (06-14),Mechanical,1,5
+03-CREW-01,MINE_03,2026-01-27,A (06-14),Mechanical,1,5
+03-CREW-01,MINE_03,2026-01-28,A (06-14),Mechanical,1,3
+03-CREW-01,MINE_03,2026-01-29,A (06-14),Mechanical,1,5
+03-CREW-01,MINE_03,2026-01-30,A (06-14),Mechanical,1,3
+03-CREW-01,MINE_03,2026-01-31,A (06-14),Mechanical,1,4
+03-CREW-01,MINE_03,2026-02-01,A (06-14),Mechanical,1,4
+03-CREW-01,MINE_03,2026-02-02,A (06-14),Mechanical,1,5
+03-CREW-01,MINE_03,2026-02-03,A (06-14),Mechanical,1,5
+03-CREW-01,MINE_03,2026-02-04,A (06-14),Mechanical,1,3
+03-CREW-01,MINE_03,2026-02-05,A (06-14),Mechanical,1,3
+03-CREW-01,MINE_03,2026-02-06,A (06-14),Mechanical,1,3
+03-CREW-01,MINE_03,2026-02-07,A (06-14),Mechanical,1,3
+03-CREW-01,MINE_03,2026-02-08,A (06-14),Mechanical,1,5
+03-CREW-02,MINE_03,2026-01-26,B (14-22),Belt splicing|Mechanical,1,4
+03-CREW-02,MINE_03,2026-01-27,B (14-22),Belt splicing|Mechanical,1,4
+03-CREW-02,MINE_03,2026-01-28,B (14-22),Belt splicing|Mechanical,1,3
+03-CREW-02,MINE_03,2026-01-29,B (14-22),Belt splicing|Mechanical,1,5
+03-CREW-02,MINE_03,2026-01-30,B (14-22),Belt splicing|Mechanical,1,3
+03-CREW-02,MINE_03,2026-01-31,B (14-22),Belt splicing|Mechanical,1,3
+03-CREW-02,MINE_03,2026-02-01,B (14-22),Belt splicing|Mechanical,1,3
+03-CREW-02,MINE_03,2026-02-02,B (14-22),Belt splicing|Mechanical,1,3
+03-CREW-02,MINE_03,2026-02-03,B (14-22),Belt splicing|Mechanical,1,3
+03-CREW-02,MINE_03,2026-02-04,B (14-22),Belt splicing|Mechanical,1,3
+03-CREW-02,MINE_03,2026-02-05,B (14-22),Belt splicing|Mechanical,1,5
+03-CREW-02,MINE_03,2026-02-06,B (14-22),Belt splicing|Mechanical,1,5
+03-CREW-02,MINE_03,2026-02-07,B (14-22),Belt splicing|Mechanical,1,3
+03-CREW-02,MINE_03,2026-02-08,B (14-22),Belt splicing|Mechanical,1,3
+03-CREW-03,MINE_03,2026-01-26,C (22-06),Belt splicing|Electrical,1,4
+03-CREW-03,MINE_03,2026-01-27,C (22-06),Belt splicing|Electrical,1,4
+03-CREW-03,MINE_03,2026-01-28,C (22-06),Belt splicing|Electrical,1,3
+03-CREW-03,MINE_03,2026-01-29,C (22-06),Belt splicing|Electrical,1,5
+03-CREW-03,MINE_03,2026-01-30,C (22-06),Belt splicing|Electrical,1,5
+03-CREW-03,MINE_03,2026-01-31,C (22-06),Belt splicing|Electrical,1,3
+03-CREW-03,MINE_03,2026-02-01,C (22-06),Belt splicing|Electrical,1,5
+03-CREW-03,MINE_03,2026-02-02,C (22-06),Belt splicing|Electrical,1,3
+03-CREW-03,MINE_03,2026-02-03,C (22-06),Belt splicing|Electrical,1,5
+03-CREW-03,MINE_03,2026-02-04,C (22-06),Belt splicing|Electrical,1,5
+03-CREW-03,MINE_03,2026-02-05,C (22-06),Belt splicing|Electrical,1,3
+03-CREW-03,MINE_03,2026-02-06,C (22-06),Belt splicing|Electrical,1,4
+03-CREW-03,MINE_03,2026-02-07,C (22-06),Belt splicing|Electrical,1,3
+03-CREW-03,MINE_03,2026-02-08,C (22-06),Belt splicing|Electrical,1,4
+03-CREW-04,MINE_03,2026-01-26,A (06-14),Electrical|Mechanical,1,3
+03-CREW-04,MINE_03,2026-01-27,A (06-14),Electrical|Mechanical,1,3
+03-CREW-04,MINE_03,2026-01-28,A (06-14),Electrical|Mechanical,1,5
+03-CREW-04,MINE_03,2026-01-29,A (06-14),Electrical|Mechanical,1,4
+03-CREW-04,MINE_03,2026-01-30,A (06-14),Electrical|Mechanical,1,3
+03-CREW-04,MINE_03,2026-01-31,A (06-14),Electrical|Mechanical,1,5
+03-CREW-04,MINE_03,2026-02-01,A (06-14),Electrical|Mechanical,0,3
+03-CREW-04,MINE_03,2026-02-02,A (06-14),Electrical|Mechanical,1,3
+03-CREW-04,MINE_03,2026-02-03,A (06-14),Electrical|Mechanical,1,5
+03-CREW-04,MINE_03,2026-02-04,A (06-14),Electrical|Mechanical,1,5
+03-CREW-04,MINE_03,2026-02-05,A (06-14),Electrical|Mechanical,1,5
+03-CREW-04,MINE_03,2026-02-06,A (06-14),Electrical|Mechanical,1,5
+03-CREW-04,MINE_03,2026-02-07,A (06-14),Electrical|Mechanical,0,3
+03-CREW-04,MINE_03,2026-02-08,A (06-14),Electrical|Mechanical,1,3
+03-CREW-05,MINE_03,2026-01-26,B (14-22),Belt splicing|Mechanical,1,4
+03-CREW-05,MINE_03,2026-01-27,B (14-22),Belt splicing|Mechanical,1,5
+03-CREW-05,MINE_03,2026-01-28,B (14-22),Belt splicing|Mechanical,1,4
+03-CREW-05,MINE_03,2026-01-29,B (14-22),Belt splicing|Mechanical,1,5
+03-CREW-05,MINE_03,2026-01-30,B (14-22),Belt splicing|Mechanical,1,4
+03-CREW-05,MINE_03,2026-01-31,B (14-22),Belt splicing|Mechanical,1,3
+03-CREW-05,MINE_03,2026-02-01,B (14-22),Belt splicing|Mechanical,1,4
+03-CREW-05,MINE_03,2026-02-02,B (14-22),Belt splicing|Mechanical,1,5
+03-CREW-05,MINE_03,2026-02-03,B (14-22),Belt splicing|Mechanical,1,5
+03-CREW-05,MINE_03,2026-02-04,B (14-22),Belt splicing|Mechanical,0,5
+03-CREW-05,MINE_03,2026-02-05,B (14-22),Belt splicing|Mechanical,1,3
+03-CREW-05,MINE_03,2026-02-06,B (14-22),Belt splicing|Mechanical,0,3
+03-CREW-05,MINE_03,2026-02-07,B (14-22),Belt splicing|Mechanical,1,5
+03-CREW-05,MINE_03,2026-02-08,B (14-22),Belt splicing|Mechanical,0,5
+03-CREW-06,MINE_03,2026-01-26,C (22-06),Electrical,1,3
+03-CREW-06,MINE_03,2026-01-27,C (22-06),Electrical,0,4
+03-CREW-06,MINE_03,2026-01-28,C (22-06),Electrical,0,3
+03-CREW-06,MINE_03,2026-01-29,C (22-06),Electrical,1,5
+03-CREW-06,MINE_03,2026-01-30,C (22-06),Electrical,1,3
+03-CREW-06,MINE_03,2026-01-31,C (22-06),Electrical,1,5
+03-CREW-06,MINE_03,2026-02-01,C (22-06),Electrical,1,4
+03-CREW-06,MINE_03,2026-02-02,C (22-06),Electrical,1,5
+03-CREW-06,MINE_03,2026-02-03,C (22-06),Electrical,1,5
+03-CREW-06,MINE_03,2026-02-04,C (22-06),Electrical,0,4
+03-CREW-06,MINE_03,2026-02-05,C (22-06),Electrical,1,3
+03-CREW-06,MINE_03,2026-02-06,C (22-06),Electrical,1,4
+03-CREW-06,MINE_03,2026-02-07,C (22-06),Electrical,1,4
+03-CREW-06,MINE_03,2026-02-08,C (22-06),Electrical,0,3

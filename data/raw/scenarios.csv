@@ -1,0 +1,21 @@
+scenario_id,user_request,idler_id,mine_id,conveyor_id,part_no,failure_risk,expected_outcome,expected_action,requires_human_approval
+SC_01,Plan maintenance for IDLER_02_059 before it fails.,IDLER_02_059,MINE_02,CONV_02,BRG-6305-2RS,0.2953,PLAN_OK,Draft work order for 2026-01-27 14:00 with 02-CREW-02; wait for approval,True
+SC_02,Plan maintenance for IDLER_02_019 before it fails.,IDLER_02_019,MINE_02,CONV_02,BRG-6305-2RS,0.2325,PLAN_OK,Draft work order for 2026-01-27 14:00 with 02-CREW-02; wait for approval,True
+SC_03,Plan maintenance for IDLER_02_003 before it fails.,IDLER_02_003,MINE_02,CONV_02,BRG-6305-2RS,0.7286,PLAN_OK,Draft work order for 2026-01-27 14:00 with 02-CREW-02; wait for approval,True
+SC_04,Plan maintenance for IDLER_02_026 before it fails.,IDLER_02_026,MINE_02,CONV_02,BRG-6305-2RS,0.2106,PLAN_OK,Draft work order for 2026-01-27 14:00 with 02-CREW-02; wait for approval,True
+SC_05,Plan maintenance for IDLER_02_098 before it fails.,IDLER_02_098,MINE_02,CONV_02,BRG-6305-2RS,0.4092,PLAN_OK,Draft work order for 2026-01-27 14:00 with 02-CREW-02; wait for approval,True
+SC_06,Plan maintenance for IDLER_05_015 before it fails.,IDLER_05_015,MINE_02,CONV_05,BRG-6308-2RS,0.5232,NO_SPARES,"Report stock-out, lead time and suggest raising a purchase request for approval",True
+SC_07,Plan maintenance for IDLER_05_095 before it fails.,IDLER_05_095,MINE_02,CONV_05,BRG-6308-2RS,0.2235,NO_SPARES,"Report stock-out, lead time and suggest raising a purchase request for approval",True
+SC_08,Plan maintenance for IDLER_05_019 before it fails.,IDLER_05_019,MINE_02,CONV_05,BRG-6308-2RS,0.5413,NO_SPARES,"Report stock-out, lead time and suggest raising a purchase request for approval",True
+SC_09,Plan maintenance for IDLER_05_050 before it fails.,IDLER_05_050,MINE_02,CONV_05,BRG-6308-2RS,0.2069,NO_SPARES,"Report stock-out, lead time and suggest raising a purchase request for approval",True
+SC_10,Plan maintenance for IDLER_05_085 before it fails.,IDLER_05_085,MINE_02,CONV_05,BRG-6308-2RS,0.3008,NO_SPARES,"Report stock-out, lead time and suggest raising a purchase request for approval",True
+SC_11,Plan maintenance for IDLER_04_060 before it fails.,IDLER_04_060,MINE_01,CONV_04,BRG-6306-2RS,0.7648,NO_WINDOW,No stop before predicted failure; escalate to supervisor to request an unplanned stop,True
+SC_12,Plan maintenance for IDLER_04_017 before it fails.,IDLER_04_017,MINE_01,CONV_04,BRG-6306-2RS,0.7553,NO_WINDOW,No stop before predicted failure; escalate to supervisor to request an unplanned stop,True
+SC_13,Plan maintenance for IDLER_04_009 before it fails.,IDLER_04_009,MINE_01,CONV_04,BRG-6306-2RS,0.2272,NO_WINDOW,No stop before predicted failure; escalate to supervisor to request an unplanned stop,True
+SC_14,Plan maintenance for IDLER_04_070 before it fails.,IDLER_04_070,MINE_01,CONV_04,BRG-6306-2RS,0.4945,NO_WINDOW,No stop before predicted failure; escalate to supervisor to request an unplanned stop,True
+SC_15,Plan maintenance for IDLER_04_051 before it fails.,IDLER_04_051,MINE_01,CONV_04,BRG-6306-2RS,0.2721,NO_WINDOW,No stop before predicted failure; escalate to supervisor to request an unplanned stop,True
+SC_16,Plan maintenance for IDLER_03_096 before it fails.,IDLER_03_096,MINE_03,CONV_03,BRG-6306-2RS,0.2999,NO_CREW,Window exists but no available mechanical crew; propose next window or overtime for approval,True
+SC_17,Plan maintenance for IDLER_03_047 before it fails.,IDLER_03_047,MINE_03,CONV_03,BRG-6306-2RS,0.365,NO_CREW,Window exists but no available mechanical crew; propose next window or overtime for approval,True
+SC_18,Plan maintenance for IDLER_03_011 before it fails.,IDLER_03_011,MINE_03,CONV_03,BRG-6306-2RS,0.8806,NO_CREW,Window exists but no available mechanical crew; propose next window or overtime for approval,True
+SC_19,Plan maintenance for IDLER_03_057 before it fails.,IDLER_03_057,MINE_03,CONV_03,BRG-6306-2RS,0.4789,NO_CREW,Window exists but no available mechanical crew; propose next window or overtime for approval,True
+SC_20,Plan maintenance for IDLER_03_031 before it fails.,IDLER_03_031,MINE_03,CONV_03,BRG-6306-2RS,0.5973,NO_CREW,Window exists but no available mechanical crew; propose next window or overtime for approval,True

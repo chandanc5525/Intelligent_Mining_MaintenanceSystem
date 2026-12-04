@@ -1,0 +1,15 @@
+<svg viewBox="0 0 1200 320" xmlns="http://www.w3.org/2000/svg" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b2545"/><stop offset="1" stop-color="#13315c"/></linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe6ee"/><stop offset="0.5" stop-color="#9fb0c3"/><stop offset="1" stop-color="#5c6f85"/></linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#06d6a0" stop-opacity="0.45"/><stop offset="1" stop-color="#06d6a0" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="320" rx="14" fill="url(#bg)"/>
+  <circle cx="1040" cy="160" r="210" fill="url(#glow)"/>
+  <g transform="translate(1040,160)" stroke="#e8eef5" stroke-width="3"><line x1="0" y1="0" x2="-95" y2="-70"/><line x1="0" y1="0" x2="95" y2="-70"/><line x1="0" y1="0" x2="-95" y2="70"/><line x1="0" y1="0" x2="95" y2="70"/><circle r="45" fill="#06d6a0"/><text y="10" text-anchor="middle" font-size="28" font-weight="700" fill="#0b2545" stroke="none">AI</text><g fill="url(#steel)"><circle cx="-95" cy="-70" r="24"/><circle cx="95" cy="-70" r="24"/><circle cx="-95" cy="70" r="24"/><circle cx="95" cy="70" r="24"/></g><text x="0" y="128" text-anchor="middle" font-size="16" fill="#e8eef5" stroke="none">human approval</text></g>
+  <text x="60" y="70" font-size="16" letter-spacing="3" fill="#06d6a0" font-weight="600">DATA SCIENCE &amp; AI LEARNER PROJECT</text>
+  <text x="60" y="130" font-size="44" font-weight="700" fill="#ffffff">Agentic Maintenance Planner</text>
+  <text x="60" y="178" font-size="22" fill="#c9d6e3">From bearing-failure risk to an approved work order</text>
+  <text x="60" y="212" font-size="15" fill="#8da9c4">Innovate. Transform. Empower.  |  github.com/chandanc5525</text>
+  <rect x="60" y="236" width="215" height="36" rx="18" fill="none" stroke="#06d6a0" stroke-width="2"/><text x="167" y="260" text-anchor="middle" font-size="16" fill="#e8eef5">agentic AI</text><rect x="290" y="236" width="215" height="36" rx="18" fill="none" stroke="#06d6a0" stroke-width="2"/><text x="397" y="260" text-anchor="middle" font-size="16" fill="#e8eef5">L3 advanced</text>
+</svg>
